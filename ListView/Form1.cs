@@ -5,14 +5,7 @@ namespace ListView
         public Form1()
         {
             InitializeComponent();
-            listView1.View = View.Details;
-            listView1.FullRowSelect = true;
-            listView1.GridLines = true;
-
-            btnThem.Click += btnThem_Click;
-            btnSua.Click += btnSua_Click;
-            btnXoa.Click += btnXoa_Click;
-            listView1.SelectedIndexChanged += listView1_SelectedIndexChanged;
+         
         }
 
 
@@ -26,9 +19,6 @@ namespace ListView
 
             listView1.Items.Add(item);
 
-            txtHo.Clear();
-            txtTen.Clear();
-            txtPhone.Clear();
         }
 
         private void btnSua_Click(object sender, EventArgs e)
